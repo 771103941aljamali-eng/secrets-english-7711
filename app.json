@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "أسرار اللغة الإنجليزية",
+    "name": "Secrets of English",
     "slug": "secrets-english",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -27,7 +27,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": a57516ae-3a4d-43c4-bf52-bdc9366274a8
+        "projectId": "a57516ae-3a4d-43c4-bf52-bdc9366274a8"
       }
     }
   }
